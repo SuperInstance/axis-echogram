@@ -47,7 +47,10 @@ impl fmt::Display for EchogramError {
                 write!(f, "axis {axis} has empty extent 0")
             }
             Self::CellCountMismatch { expected, got } => {
-                write!(f, "cell count {got} does not match shape product {expected}")
+                write!(
+                    f,
+                    "cell count {got} does not match shape product {expected}"
+                )
             }
             Self::MissingTimeAxis => {
                 write!(f, "time axis is required and was absent")
